@@ -4,4 +4,4 @@ Welcome to the nexpose-client wiki!
 
 Here are walk-throughs of how to use certain features in the gem.
 
-[Using Sites](Using Sites)
+[Using Sites](https://github.com/rapid7/nexpose-client/wiki/Using-Sites)
