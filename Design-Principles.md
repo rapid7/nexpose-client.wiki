@@ -3,7 +3,7 @@ Although the Nexpose gem currently contains a few disparate design approaches, w
 ## Types of Objects
 Where possible, all data structures in the Nexpose gem should be objects. Among those objects, there are two general types: data access and data manipulation.
 
-In general, when an object is only useful for data access, it should follow the form ...Summary. When an object is meant to be used for data manipulation, such as changing existing configuration or adding new data, then it should have a name that directly reflects the object. For example, SiteSummary versus Site. SiteSummary represents a read-only view of site information, returned by a site listing request for all sites. Site, on the other hand, represent a single site that the user wished to manipulate.
+In general, when an object is only useful for data access, it should follow the form ...Summary. When an object is meant to be used for data manipulation, such as changing existing configuration or adding new data, then it should have a name that directly reflects the object. For example, SiteSummary versus Site. SiteSummary represents a read-only view of site information, returned by a site listing request for all sites. Site, on the other hand, represent a single site that the user wished to manipulate. The word "Config" should be avoided in class names (with the exception of ReportConfig).
 
 ## Calls on the Connection
 Quite a few calls are made directly against the connection. These include listing, search, and delete requests.
@@ -12,3 +12,6 @@ Where possible, these methods should be named "verb_object". For example, delete
 
 ## Passing the Connection
 The Connection object should not be saved inside other objects. When a data manipulation object needs to persist changes to a console, the connection should be passed into the call. So saving a site should be site.save(nsc)
+
+## Consistent Names
+Because the gem crosses different versions of the Nexpose API, each with different call semantics, the gem should attempt to unify that interface. As such, configuration objects should favor the method names load, save, and delete over other alternatives.
