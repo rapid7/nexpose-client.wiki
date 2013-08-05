@@ -6,3 +6,9 @@ Here are walk-throughs of how to use certain features in the gem.
 
 * [Using Sites](https://github.com/rapid7/nexpose-client/wiki/Using-Sites)
 * [Using Reports](https://github.com/rapid7/nexpose-client/wiki/Using-Reports)
+
+## Development
+
+This is information about developing the gem itself.
+
+* [Design Principles](https://github.com/rapid7/nexpose-client/wiki/Design-Principles)
