@@ -1,0 +1,14 @@
+Although the Nexpose gem currently contains a few disparate design approaches, we want to move toward a singular design principle that keeps the interface uniform and easy to understand. This document seeks to lay out those principles.
+
+## Types of Objects
+Where possible, all data structures in the Nexpose gem should be objects. Among those objects, there are two general types: data access and data manipulation.
+
+In general, when an object is only useful for data access, it should follow the form ...Summary. When an object is meant to be used for data manipulation, such as changing existing configuration or adding new data, then it should have a name that directly reflects the object. For example, SiteSummary versus Site. SiteSummary represents a read-only view of site information, returned by a site listing request for all sites. Site, on the other hand, represent a single site that the user wished to manipulate.
+
+## Calls on the Connection
+Quite a few calls are made directly against the connection. These include listing, search, and delete requests.
+
+Where possible, these methods should be named "verb_object". For example, delete_engine or list_sites. It is also reasonable to alias these to simple call "sites" for the listing requests.
+
+## Passing the Connection
+The Connection object should not be saved inside other objects. When a data manipulation object needs to persist changes to a console, the connection should be passed into the call. So saving a site should be site.save(nsc)
