@@ -15,3 +15,6 @@ The Connection object should not be saved inside other objects. When a data mani
 
 ## Consistent Names
 Because the gem crosses different versions of the Nexpose API, each with different call semantics, the gem should attempt to unify that interface. As such, configuration objects should favor the method names load, save, and delete over other alternatives.
+
+## Avoid Repetition
+The gem should strive to avoid calls that will duplicate semantic names. For example, having site.site_id provides no additional details over site.id, just more typing.
