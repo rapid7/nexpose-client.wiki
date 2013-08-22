@@ -18,7 +18,7 @@ This can be useful, particularly as a building block for other operations that d
 
 ## Create a new template based upon an existing one
 
-    template = ReportTemplate.get(nsc, 'audit-report')
+    template = ReportTemplate.load(nsc, 'audit-report')
     template.name = "#{template.name} Copy"
     template.id = -1
     template.built_in = false
@@ -28,7 +28,7 @@ This can be useful, particularly as a building block for other operations that d
 
 ## Generate a new report from an existing configuration
 
-    config = ReportConfig.get(nsc, 15)
+    config = ReportConfig.load(nsc, 15)
     summary = config.generate(nsc)
     unless summary.status == 'Started'
       puts "Report ID 15 finished on #{summary.generated_on} with a status of #{summary.status}."
@@ -60,12 +60,12 @@ Simple way of cleaning out old, invalid report attempts.
 
 ## Get a listing of all PCI-related report templates
 
-    pci_templates = nsc.report_template_listing.select { |tmp| tmp.name =~ /PCI/ }
+    pci_templates = nsc.report_templates.select { |tmp| tmp.name =~ /PCI/ }
     pci_templates.each { |tmp| puts tmp.id }
 
 ## Get a list of all report IDs successfully generated since 13 August 2012
 
-    reports = nsc.report_listing.select do |report|
+    reports = nsc.reports.select do |report|
       report.status == 'Generated' && report.generated_on > '20120813T000000000'
     end
     reports.each { |report| puts report.config_id }
