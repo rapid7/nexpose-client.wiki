@@ -12,3 +12,9 @@ Here are walk-throughs of how to use certain features in the gem.
 This is information about developing the gem itself.
 
 * [Design Principles](https://github.com/rapid7/nexpose-client/wiki/Design-Principles)
+
+### Conversion Guides
+
+Guides for converting across version of the gem.
+
+* [0.2.x to 0.5](https://github.com/rapid7/nexpose-client/wiki/Conversion-Guide:-0.2.x-to-0.5.0)
