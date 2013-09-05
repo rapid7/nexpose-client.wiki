@@ -1,6 +1,18 @@
-This is a break-down of the breaking API changes between versions 0.2.x and 0.5. It should aid in converting existing scripts which you may have written. I've tried to organize these by which ones are most likely to affect existing code.
+This is a break-down of the breaking API changes between versions 0.2.x and 0.5. It should aid in converting existing scripts which you may have written. I've tried to organize these by which ones are most likely to affect existing code. This document does not extensively cover wholly new features introduced in the 0.5 version of the gem.
 
-## Asset Groups
+## Site
+
+_site_listing_ has been renamed to _list_sites_, or simply _sites_. The _SiteListing_ class has been removed in lieu of this method.
+
+Similarly, _site_device_listing_ has been renamed to _list_site_devices_, or simply _devices_.
+
+_site_delete_ has been renamed to _delete_site_.
+
+Sites no longer store the underlying IPs in the _IPRange_ class as _IPAddr_ objects. They are simply strings, which make for easier comparison with external resources. It still uses the _IPAddr_ class in places for validation.
+
+The _Site.scan_ method now returns a _Scan_ object. See the **Scan** section below.
+
+## Asset Group
 
 _asset_group_delete_ has been renamed to _delete_asset_group_.
 
@@ -50,7 +62,7 @@ The _EnginePool_ constructor arguments have be reordered to better map to the mo
 
 _EnginePool_ methods have been reorganized to match interface elsewhere. The following methods were removed: _load_details_, _update_, _create_. The corresponding methods are now _load_ and _save_. The _save_ method handles whether it is an update or created based upon whether the _id_ is set to -1.
 
-## Credentials
+## Credential
 
 The _AdminCredentials_ class has been renamed to _Credential_ (not plural, as it represents a single credential).
 
@@ -64,6 +76,18 @@ Several _set_ methods were removed. They can be accessed directly, such as _cred
 
 Method _set_privilege_credentials_ renamed to _add_privilege_credentials_.
 
+# Vulnerability
+
+_vuln_listing_ has been renamed to _list_vulns_, or simply _vulns_.
+
 ## Alert
 
 The _Alert_ field _alert_ changes to _type_.
+
+## Ticket
+
+Ticketing has been completely rewritten. Version 0.2 and earlier used keyword maps for all of the methods. 0.5 uses classes exclusively.
+
+## Vulnerability Exception
+
+Vulnerability Exceptions have been completely rewritten. Version 0.2 and earlier used keyword maps for all of the methods. 0.5 uses classes exclusively.
