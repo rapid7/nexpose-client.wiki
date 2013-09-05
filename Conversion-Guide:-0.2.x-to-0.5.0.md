@@ -1,5 +1,31 @@
 This is a break-down of the breaking API changes between versions 0.2.x and 0.5. It should aid in converting existing scripts which you may have written. I've tried to organize these by which ones are most likely to affect existing code.
 
+## Asset Groups
+
+_asset_group_delete_ has been renamed to _delete_asset_group_.
+
+The _rescan_assets_ methods returns a Hash with site IDs as the key, providing more information and context than the call used to.
+
+## Scan
+
+The _site_device_scan_start_ method has been removed. It is replaced by several different methods meeting the different purposes this single method was trying to achieve. The new methods are: _scan_device_ and _scan_devices_ (to scan by Device, an object returned by other methods in the gem), _scan_asset_ and _scan_assets_ (to scan by host name or IP address), _scan_ips_ (to scan by raw IP addresses), and _scan_site_ (to scan an entire site).
+
+_scan_pause_ and _scan_resume_ has been renamed to _pause_scan_ and _resume_scan_.
+
+_scan_site_ now returns a new object, _Scan_. It contains the scan and engine IDs. Previously, the method returned an Array of this information.
+
+## Report
+
+_report_listing_ has been renamed to _list_reports_, or simply _reports_.
+
+The method _get_report_config_ has been removed in favor of _ReportConfig.load_.
+
+## Report Template
+
+The method _report_template_listing_ is now _list_report_templates_, or simply _report_templates_.
+
+The method _get_report_template_ has been removed in favor of _ReportTemplate.load_.
+
 ## Engine
 
 The _EngineConfig_ class has been renamed to simply _Engine_.
