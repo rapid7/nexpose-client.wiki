@@ -24,10 +24,10 @@ This will copy an existing Site configuration, keeping all data the same except 
 
     site = Site.copy(nsc, 42)
     site.name = 'West Coast Web Servers'
-    site.assets = []
-    site.assets << HostName.new('wc-web.company.com')
-    site.assets << IPRange.new('10.2.0.0', '10.2.0.5')
-    site.assets << IPRange.new('10.2.0.24')
+    site.assets = []  # Clear out existing assets from configuration.
+    site.add_host('wc-web.company.com')
+    site.add_ip_range('10.2.0.0', '10.2.0.5')
+    site.add_ip('10.2.0.24')
     site.save(nsc)
 
 ## Create a new Site from scratch
@@ -36,6 +36,6 @@ This example creates a new Site from scratch, launching a scan against the newly
 
     site = Site.new('BC Servers', 'full-audit-with-correlation')
     site.description = 'All servers in the BC domain. Using correlation scan template.'
-    site.assets << IPRange.new('10.2.0.0', '10.2.2.128')
+    site.add_ip_range('10.2.0.0', '10.2.2.128')
     site.save(nsc)
     site.scan(nsc)
