@@ -73,7 +73,7 @@ Simple way of cleaning out old, invalid report attempts.
 ## Create a new report from scratch and download
 
     report = ReportConfig.new('CSV Export', 'basic-vulnerability-check-results', 'csv')
-    report.filters << Filter.new('site', 31)
+    report.add_filter('site', 31)
     id = report.save(nsc, true)
     puts "Report saved with ID #{id}"
     until nsc.last_report(id)
