@@ -35,4 +35,23 @@ If you wish to search for "any" criteria, you need to qualify the match when cre
 
 # Dynamic Asset Groups
 
+Dynamic Asset Groups share the _Criteria_ construct to define the group. A list of the groups and matching assets can be accessed through the existing groups API.
+
 ## Saving a New Group
+
+To create a dynamic asset group, you must have criteria for it to be based on. The following creates a group based upon vulnerabilities with high CVSS scores.
+
+    cvss = Criterion.new(Search::Field::CVSS_SCORE, Search::Operator::GREATER_THAN, 9.0)
+    criteria = Criteria.new(cvss)
+    dag = DynamicAssetGroup.new('High CVSS Vuln Assets', criteria, 'All assets with a vuln finding greater than 9.0')
+    dag.save(nsc)
+
+## Loading an Existing Group
+
+To pull in and edit an existing configuration, you need to use the specialized classes. Saving an existing dynamic group using the static methods will convert groups to static groups. The following loads and modifies a group to match only Linux machines.
+
+    dag = DynamicAssetGroup.load(nsc, 159)
+    linux = Criterion.new(Search::Field::OS, Search::Operator::CONTAINS, 'linux')
+    dag.criteria.criteria << linux
+    dag.name = 'High CVSS Linux'
+    dag.save(nsc)
