@@ -30,8 +30,8 @@ If you wish to search for "any" criteria, you need to qualify the match when cre
 
     php = Criterion.new(Search::Field::VULNERABILITY, Search::Operator::CONTAINS, 'php')
     apache = Criterion.new(Search::Field::VULNERABILITY, Search::Operator::CONTAINS, 'apache')
-    criteria = Criteria.new([php, apache])
-    assets = nsc.search(criteria, 'OR')
+    criteria = Criteria.new([php, apache], 'OR')
+    assets = nsc.search(criteria)
 
 # Dynamic Asset Groups
 
