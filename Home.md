@@ -15,6 +15,6 @@ This is information about developing the gem itself.
 
 ### Conversion Guides
 
-Guides for converting across version of the gem.
+Guides for converting across versions of the gem.
 
 * [0.2.x to 0.5](https://github.com/rapid7/nexpose-client/wiki/Conversion-Guide:-0.2.x-to-0.5.0)
