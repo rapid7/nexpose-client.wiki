@@ -18,3 +18,6 @@ Because the gem crosses different versions of the Nexpose API, each with differe
 
 ## Avoid Repetition
 The gem should strive to avoid calls that will duplicate semantic names. For example, having site.site_id provides no additional details over site.id, just more typing.
+
+## Private Methods
+There are a number of methods in the gem which aren't meant for external consumption, and these are prefixed with an underscore (_). All methods which aid in the development of the gem but do not provide a clear customer-facing value should be prefixed this way.
