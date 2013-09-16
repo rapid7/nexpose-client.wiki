@@ -8,6 +8,8 @@ Adds the **SharedCredential** class, allowing for creating, editing, and deletin
 
 Adds constants to the **Credential** class. These constants, **Type** and **ElevationType**, are common to site credential and shared credential calls.
 
+Adds scan status constants under **Scan::Status**.
+
 ## Bug Fixes
 
 None.
