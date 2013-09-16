@@ -19,7 +19,7 @@ This will get an Array of all existing credentials. This is just a summary of ea
 
 Load in the configuration details of a credential. This can be used to modify the existing cred.
 
-Note that when password information has already been saved, it is not transfered as part of this request. If the credential is saved without password details, they will be preserved on the console. You should only set password information if it is changing.
+Note that when password information has already been saved, it is not transferred as part of this request. If the credential is saved without password details, they will be preserved on the console. You should only set password information if it is changing.
 
 Here we add site 42 to the list of sites this shared credential is applied to.
 
@@ -49,7 +49,7 @@ Through the web interface, shared credentials can be assigned to all sites or a 
 
 This functionality could be used to temporarily disable the credential on all sites, for example if it is known that an account is temporarily locked out. Turning it back on is just a matter of clearing the _disabled_ list.
 
-    # Disabled this credential on all sites.
+    # Disable this credential on all sites.
     cred = SharedCredential.load(nsc, 13)
     cred.disabled = cred.sites
     cred.save(nsc)
