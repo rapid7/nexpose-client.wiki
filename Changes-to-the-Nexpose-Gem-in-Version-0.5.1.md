@@ -10,6 +10,8 @@ Adds constants to the **Credential** class. These constants, **Type** and **Elev
 
 Adds scan status constants under **Scan::Status**.
 
+Adds scheduling type constants under **Schedule::Type**.
+
 ## Bug Fixes
 
 None.
