@@ -1,4 +1,4 @@
-Here's a walk-through of how to scan, as of version 0.5.0 of the gem.
+Here's a walk-through of how to scan, as of version 0.5.1 of the gem.
 
 In order to keep verbosity to a minimum, all of the examples assume that the Nexpose module has been _included_:
 
@@ -31,6 +31,6 @@ For many scripts, you may wish to track the current status of a scan, particular
     begin
       sleep(30)
       status = nsc.scan_status(scan.id)
-    end while status == 'running'
+    end while status == Scan::Status::RUNNING
 
 ## Scheduling Scans
