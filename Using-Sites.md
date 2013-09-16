@@ -9,7 +9,7 @@ As with all uses of the gem, in order to interact with a Nexpose console you wil
     nsc = Connection.new('10.2.0.1', 'nxadmin', 'secret-password')
     nsc.login
 
-## Get an existing Site configuration from a console
+## Get an Existing Site Configuration from a Console
 
 This will load in the configuration of an existing site. It can be used to modify or query the site. In the example below the engine that scans are run on and the scan template is changed.
 
@@ -18,7 +18,7 @@ This will load in the configuration of an existing site. It can be used to modif
     site.scan_template = 'full-audit'
     site.save(nsc)
 
-## Copy an existing Site
+## Copy an Existing Site
 
 This will copy an existing Site configuration, keeping all data the same except for the site ID and the name. This can be useful for duplicating a common template. It also demonstrates how to add new assets to a site.
 
@@ -30,7 +30,7 @@ This will copy an existing Site configuration, keeping all data the same except 
     site.add_ip('10.2.0.24')
     site.save(nsc)
 
-## Create a new Site from scratch
+## Create a New Site from Scratch
 
 This example creates a new Site from scratch, launching a scan against the newly created site once it is complete.
 
