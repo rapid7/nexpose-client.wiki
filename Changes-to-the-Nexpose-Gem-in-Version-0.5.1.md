@@ -1,3 +1,5 @@
+Release 16 September 2013.
+
 There are no breaking changes in 0.5.1
 
 Version 0.5.1 is backwards compatible with 0.5.0
