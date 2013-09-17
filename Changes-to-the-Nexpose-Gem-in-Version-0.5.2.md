@@ -9,5 +9,4 @@ Version 0.5.2 is backwards compatible with 0.5.0
 None
 
 ## New Features
-
-Add backup functionality to the gem, including listing out existing backups, initiating a backup or restore, or deleting existing backups from the system. Please note that backup and restore require Nexpose to reboot twice, and active connections will be lost once initiated.
+Add backup functionality to the gem, including listing out existing backups, initiating a backup or restore, and deleting existing backups from the system. Please note that backup and restore require Nexpose to reboot twice, and active connections will be lost once initiated.
