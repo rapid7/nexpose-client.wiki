@@ -1,0 +1,13 @@
+Release pending.
+
+There are no breaking changes in 0.5.2
+
+Version 0.5.2 is backwards compatible with 0.5.0
+
+## Bug Fixes
+
+None
+
+## New Features
+
+Add backup functionality to the gem, including listing out existing backups, initiating a backup or restore, or deleting existing backups from the system. Please note that backup and restore require Nexpose to reboot twice, and active connections will be lost once initiated.
