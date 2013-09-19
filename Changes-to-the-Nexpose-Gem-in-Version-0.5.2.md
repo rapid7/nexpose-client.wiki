@@ -10,5 +10,7 @@ Report _config_id_ and _owner_ attributes were being parsed as strings when they
 
 Report names containing XML entities (like &) can now be saved through the gem.
 
+Fixes _IPRange_ comparison methods. When calling _Site#assets_ and then checking for _include?_ when there are a mix of _IPRange_ and _HostName_ in the assets could fail to compare.
+
 ## New Features
 Add backup functionality to the gem, including listing out existing backups, initiating a backup or restore, and deleting existing backups from the system. Please note that backup and restore require Nexpose to reboot twice, and active connections will be lost once initiated.
