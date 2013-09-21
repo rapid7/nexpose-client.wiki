@@ -1,4 +1,4 @@
-Release pending.
+Release 19 September 2013.
 
 We don't expect the changes in 0.5.2 to be breaking changes. The conversion of report _config_id_ and _owner_ attributes could break scripts that depend upon String behavior over Fixnum, such as using strict equality operators.
 
