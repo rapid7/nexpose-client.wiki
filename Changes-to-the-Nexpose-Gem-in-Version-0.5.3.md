@@ -1,4 +1,4 @@
-Released 27 September 2013.
+Release 27 September 2013.
 
 There are no breaking changes in 0.5.3.
 
