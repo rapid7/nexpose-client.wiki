@@ -1,6 +1,6 @@
 Release 27 September 2013.
 
-There are no breaking changes in 0.5.3.
+There are no expected breaking changes in 0.5.3. The _NexposeAPI_ module has been removed, but all functionality remains in the Connection object. This should improve documentation.
 
 Version 0.5.3 is backwards compatible with 0.5.0
 
