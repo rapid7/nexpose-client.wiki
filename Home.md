@@ -9,6 +9,7 @@ Here are walk-throughs of how to use certain features in the gem.
 * [Using Reports](https://github.com/rapid7/nexpose-client/wiki/Using-Reports)
 * [Using Asset Filter Searching and Dynamic Asset Groups](https://github.com/rapid7/nexpose-client/wiki/Using-Asset-Filter-Searching-and-Dynamic-Asset-Groups)
 * [Using Shared Credentials](https://github.com/rapid7/nexpose-client/wiki/Using-Shared-Credentials)
+* [Creating a Scan Template of Recent Vulnerability Checks](https://github.com/rapid7/nexpose-client/wiki/Creating-a-Scan-Template-of-Recent-Vulnerability-Checks)
 
 ## Changes by Version
 
