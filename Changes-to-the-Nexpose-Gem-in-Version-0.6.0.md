@@ -1,4 +1,4 @@
-Release TBD.
+Release 18 December 2013.
 
 There are breaking changes in 0.6.0. Underlying calls to Nexpose have changed, and some calls may not work against versions older than 5.8.2 of Nexpose. This only applied to methods which relied on the _clean_data_table!_ method.
 
