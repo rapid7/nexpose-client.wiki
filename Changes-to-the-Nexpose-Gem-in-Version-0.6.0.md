@@ -16,6 +16,6 @@ The asset_vulns call now uses the proper string identifier as the ID. For the co
 
 Report calls have been modified to accommodate SQL statements.
 
-Report Filter classes now have build in equality methods.
+Report Filter classes now have built-in equality methods.
 
 Connection#scan_templates method now returns a list of summary objects with id and name. It was previously just a list of the IDs.
