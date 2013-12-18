@@ -12,7 +12,7 @@ Engines could not be saved through the gem if they included reserved XML entity 
 
 Adds _users_ array to _Site_ object, which allows them to be retrieved and saved. Prior to 0.6, the access list to a site could be eliminated by saving through the API.
 
-The asset_vulns call now uses the proper string identifier as the ID. For the console-specific ID, users can still call _console_id_. The return value also includes date information for verified vulns.
+The asset_vulns call now uses the proper string identifier as the ID. For the console-specific ID, users can still call console_id. The return value also includes date information for verified vulns.
 
 Report calls have been modified to accommodate SQL statements.
 
