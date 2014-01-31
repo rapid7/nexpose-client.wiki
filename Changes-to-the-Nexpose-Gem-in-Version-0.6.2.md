@@ -1,4 +1,4 @@
-Release TBD
+Release 31 January 2014
 
 There are no breaking changes in this release.
 
