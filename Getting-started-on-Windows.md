@@ -7,7 +7,7 @@
   * 64-bit is required for scripts that use large data sets
 3. Install Ruby with the downloaded installer
   * Be sure to check the box to add Ruby to the path. This will make it easier to execute Ruby scripts.
-![Ruby Installer: Add Ruby executables to your PATH](http://i.imgur.com/FUMSd7F.png)
+![Ruby Installer: Add Ruby executables to your PATH](https://i.imgur.com/FUMSd7F.png)
 
 ## Install the Nexpose gem
 
