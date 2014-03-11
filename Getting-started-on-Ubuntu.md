@@ -1,6 +1,6 @@
 ## Install Ruby
 
-There are 3 typical methods to install Ruby on Ubuntu. Selecting one is up to personal preference, but some options provide more recent Ruby versions. The following assumes you are using a non-root terminal.
+There are 2 typical methods to install Ruby on Ubuntu. Selecting one is up to personal preference, but some options provide more recent Ruby versions. The following assumes you are using a non-root terminal.
 
 ### Install from Ubuntu repositories
 
