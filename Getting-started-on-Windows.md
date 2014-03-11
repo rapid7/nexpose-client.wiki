@@ -15,3 +15,28 @@
 2. Enter the following command: `gem install nexpose --no-ri --no-rdoc`
   * The no-ri and no-rdoc options reduce download size for the Rex dependencies
 3. Check the Nexpose gem version installed: `gem list | findstr nexpose`
+
+
+## Log in to Nexpose using `irb`
+
+1. In your command prompt or PowerShell prompt, run `irb` to launch the Ruby interpreter
+2. Enter the following lines to load the Nexpose gem and setup a connection to a Nexpose Security Console
+```ruby
+require 'nexpose'
+
+nsc = Nexpose::Connection.new('localhost', 'nxadmin', 'nxpassword')
+```
+  Note: Be sure to set the correct hostname or IP address, username, and password for your Nexpose Security Console.
+
+Enter the following lines to log in to Nexpose and list all sites
+```ruby
+nsc.login
+
+nsc.list_sites
+```
+When you're finished interacting with a Nexpose session, you should log out to ensure the session is freed up
+```ruby
+nsc.logout
+
+exit
+```
