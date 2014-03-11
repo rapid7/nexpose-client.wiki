@@ -12,7 +12,8 @@ There are 2 typical methods to install Ruby on Ubuntu. Selecting one is up to pe
 
 The simplest way to install Ruby with RVM is to run the following command, as a non-root user and without sudo:
 
-`\curl -sSL https://get.rvm.io | bash -s stable --ruby`
+1. `\curl -sSL https://get.rvm.io | bash -s stable --ruby`
+2. Check the Ruby version with `ruby --version`
 
 As of this writing, the above command will install the latest release of Ruby 2.1.0
 
