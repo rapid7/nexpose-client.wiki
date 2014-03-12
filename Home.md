@@ -17,6 +17,7 @@ Here are walk-throughs of how to use certain features in the gem.
 
 ## Changes by Version
 
+* [Changes to the Nexpose Gem in Version 0.6.5](https://github.com/rapid7/nexpose-client/wiki/Changes-to-the-Nexpose-Gem-in-Version-0.6.5)
 * [Changes to the Nexpose Gem in Version 0.6.4](https://github.com/rapid7/nexpose-client/wiki/Changes-to-the-Nexpose-Gem-in-Version-0.6.4)
 * [Changes to the Nexpose Gem in Version 0.6.3](https://github.com/rapid7/nexpose-client/wiki/Changes-to-the-Nexpose-Gem-in-Version-0.6.3)
 * [Changes to the Nexpose Gem in Version 0.6.2](https://github.com/rapid7/nexpose-client/wiki/Changes-to-the-Nexpose-Gem-in-Version-0.6.2)
