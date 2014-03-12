@@ -8,4 +8,6 @@ TBD
 
 ## New Features
 
-TBD
+Adds the **Silo** class, allowing for creating, editing, and deleting silos.
+Adds the **SiloProfile** class, allowing for creating, editing, and deleting silo profiles.
+Adds the **MultiTenantUser** class, allowing for creating, editing, and deleting multi-tenant users.
