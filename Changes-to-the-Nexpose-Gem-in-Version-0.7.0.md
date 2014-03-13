@@ -8,8 +8,12 @@ TBD
 
 ## New Features
 
+Adds support for Tagging, with a **Tag** class as well an numerous methods on the **Connection** class for querying tags and tagged elements.Modifies sites and groups to include tag information. Adds constants for searching by tags.
+
 Adds the **Silo** class, allowing for creating, editing, and deleting silos.
 
 Adds the **SiloProfile** class, allowing for creating, editing, and deleting silo profiles.
 
 Adds the **MultiTenantUser** class, allowing for creating, editing, and deleting multi-tenant users.
+
+Adds the **DiscoveryConnection** class, allowing for creating discovery connections and adding and modifying dynamic sites.
