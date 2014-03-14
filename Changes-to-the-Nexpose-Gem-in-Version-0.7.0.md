@@ -17,3 +17,5 @@ Adds the **SiloProfile** class, allowing for creating, editing, and deleting sil
 Adds the **MultiTenantUser** class, allowing for creating, editing, and deleting multi-tenant users.
 
 Adds the **DiscoveryConnection** class, allowing for creating discovery connections and adding and modifying dynamic sites.
+
+Adds a 'dynamic' attribute to the **AssetGroupSummary** object, so that listing the asset groups will indicate whether a group is static or dynamic.
