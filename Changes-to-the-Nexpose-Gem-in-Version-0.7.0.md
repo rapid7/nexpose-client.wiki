@@ -19,3 +19,5 @@ Adds the **MultiTenantUser** class, allowing for creating, editing, and deleting
 Adds the **DiscoveryConnection** class, allowing for creating, querying, and deleting discovery connections. Changes to the **Site** class in coordination with this allows for adding and modifying dynamic sites.
 
 Adds a 'dynamic' attribute to the **AssetGroupSummary** object, so that listing the asset groups will indicate whether a group is static or dynamic.
+
+Adds a delete_scan method to the **Connection** object. This can be used to delete individual scans from the scan history of a site. Care should be exercised, as this is a backdoor into removing data which may require DBCC to be run afterward.
