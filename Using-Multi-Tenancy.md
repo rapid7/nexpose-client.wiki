@@ -32,14 +32,14 @@ Give a user admin access to silo1 and user access to sites 3,7 and groups 4,8 of
     user = MultiTenantUser.load(nsc, 25)
     user.silo_access << SiloAccess.new do |access|
       access.silo_id = 'silo1'
-      access.role_name = 'global-admin'
+      access.role_name = Role::GLOBAL_ADMINISTRATOR
       access.default = false
       access.all_sites = true
       access.all_groups = true
     end
     user.silo_access << SiloAccess.new do |access|
       access.silo_id = 'silo2'
-      access.role_name = 'user'
+      access.role_name = Role::USER
       access.default = false
       access.all_sites = false
       access.sites = [3,7]
