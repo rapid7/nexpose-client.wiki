@@ -13,11 +13,49 @@ There are also methods in the Connection to delete each object:`delete_silo_prof
 The following methods are shared across each object: `load(nsc, id)` `save(nsc)` `delete(nsc)`
 
 The `copy(nsc, id)` method is shared between Silo and SiloProfile.
-
+## Creation
+### Silo Profile
+    profile = SiloProfile.new do |profile|
+      profile.id = 'profile1'
+      profile.name = 'Profile 1'
+      profile.description = 'Sample profile for testing'
+      profile.all_licensed_modules = true
+      profile.all_global_engines = true
+      profile.all_global_report_templates = true
+      profile.all_global_scan_templates = true
+    end
+    profile.save(nsc)
+### Silo
+    silo = Silo.new do |silo|
+      silo.id = 'silo1'
+      silo.profile_id = 'profile1'
+      silo.name = 'Network Testing'
+      silo.max_assets = 10000
+      silo.max_users = 5
+      silo.description = 'Silo for testing network configurations'
+    end
+    silo.save(nsc)
+### Multi Tenant User
+    user = MultiTenantUser.new do |user|
+      user.full_name = 'John Doe'
+      user.user_name = 'john123'
+      user.password = 'secure1234'
+      user.superuser =  false
+      user.enabled = true
+      user.auth_source_id = 1
+      user.silo_access = SiloAccess.new  do |access|
+        access.silo_id = 'default'
+        access.role_name  = Role::GLOBAL_ADMINISTRATOR
+        access.default = true
+        access.all_sites = true
+        access.all_groups = true
+      end
+    end
+    user.save(nsc)
 ## Modifying
-The following example loads an existing silo profile and restricts the text format from being used in reprots.
+The following example loads an existing silo profile and restricts the text format from being used in reports.
 
-    profile = SiloProfile.load(nsc, 'pci_profile')
+    profile = SiloProfile.load(nsc, 'profile1')
     profile.restricted_report_formats << 'text'
     profile.save(nsc)
 
