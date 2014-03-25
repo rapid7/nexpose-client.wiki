@@ -32,7 +32,7 @@ As with all uses of the gem, in order to interact with a Nexpose console you wil
 
 ## Add tag to an existing asset group
 
-   Adding a tag to a asset group applies that tag to all of the group's member assets. In this example we add a tag to an asset group with ID 31.
+   Adding a tag to an asset group applies that tag to all of the group's member assets. In this example we add a tag to an asset group with ID 31.
 
     tag = Tag.new('Group Tag', 'CUSTOM')
     tag_id = tag.add_to_group(nsc, 31)
