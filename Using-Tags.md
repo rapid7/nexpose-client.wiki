@@ -17,23 +17,32 @@ As with all uses of the gem, in order to interact with a Nexpose console you wil
     id = tag.save(nsc)
     puts "New tag saved with ID: #{id}."
 
-## Get a listing of all tag IDs
+## Get a listing of all tags
    
     tags = nsc.list_tags
-    tags.each { |tag| puts tag.id }
+    tags.each do |tag| 
+      puts "Tag ID: #{tag.id}"
+      puts "Tag name: #{tag.name}"
+      puts "Tag type: #{tag.type}"
+      puts "Associated asset IDs: #{tag.asset_ids}"
+    end
 
 ## Add tag to an existing site
     
-   Adding a tag to a site applies that tag to all of the site's member assets. In this example we add a tag to a site with ID 30.
-    
-    tag = Tag.new('Site Tag', 'CUSTOM')
-    tag_id = tag.add_to_site(nsc, 30)
-    puts "New tag with ID #{tag_id} added to Site."
+   Adding a tag to a site applies that tag to all of the assets in the site. In this example we add a Criticality tag to a site with ID 30.
+
+    tag_id = nsc.list_tags.find { |t| t.name == Tag::Type::Level.const_get('Medium') }.id
+    tag = Tag.load(nsc, tag_id)
+    site = Site.load(nsc, 30)
+    tag.add_to_site(nsc, site.id)
+    puts "New tag with ID #{tag_id} added to Site #{site.name}."
 
 ## Add tag to an existing asset group
 
-   Adding a tag to an asset group applies that tag to all of the group's member assets. In this example we add a tag to an asset group with ID 31.
+   Adding a tag to an asset group applies that tag to all of the assets in the group. In this example we add a Criticality tag to an asset group with ID 31.
 
-    tag = Tag.new('Group Tag', 'CUSTOM')
-    tag_id = tag.add_to_group(nsc, 31)
-    puts "New tag with ID #{tag_id} added to Asset Group."
+    tag_id = nsc.list_tags.find { |t| t.name == Tag::Type::Level.const_get('High') }.id
+    tag = Tag.load(nsc, tag_id)
+    dag = DynamicAssetGroup.load(nsc, 31)
+    tag.add_to_group(nsc, dag.id)
+    puts "New tag with ID #{tag_id} added to Asset Group #{dag.name}."
