@@ -1,14 +1,10 @@
-Release TBD
+Release 26 March 2014
 
 There are breaking changes in this release. When you update your Nexpose deployment to version 5.9, you will need to use at least version 0.7 of this gem in order to save asset groups. Multi-tenant calls are also redesigned and not backward compatible with earlier versions of the gem.
 
-## Bug Fixes
-
-TBD
-
 ## New Features
 
-Adds support for Tagging, with a **Tag** class as well an numerous methods on the **Connection** class for querying tags and tagged elements.Modifies sites and groups to include tag information. Adds constants for searching by tags.
+Adds support for Tagging, with a **Tag** class as well an numerous methods on the **Connection** class for querying tags and tagged elements. Modifies sites and groups to include tag information. Adds constants for searching by tags.
 
 Adds the **Silo** class, allowing for creating, editing, and deleting silos.
 
