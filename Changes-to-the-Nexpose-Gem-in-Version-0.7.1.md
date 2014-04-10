@@ -1,4 +1,6 @@
-Release TBD
+Release 10 April 2014.
+
+This release is backwards compatible with version 0.7.0.
 
 ## Bug Fixes
 
