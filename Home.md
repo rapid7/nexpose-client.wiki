@@ -22,18 +22,6 @@ Here are walk-throughs of how to use certain features in the gem.
 * [Changes to the Nexpose Gem in Version 0.7.5](https://github.com/rapid7/nexpose-client/wiki/Changes-to-the-Nexpose-Gem-in-Version-0.7.5)
 * [Changes to the Nexpose Gem in Version 0.7.1](https://github.com/rapid7/nexpose-client/wiki/Changes-to-the-Nexpose-Gem-in-Version-0.7.1)
 * [Changes to the Nexpose Gem in Version 0.7.0](https://github.com/rapid7/nexpose-client/wiki/Changes-to-the-Nexpose-Gem-in-Version-0.7.0)
-* [Changes to the Nexpose Gem in Version 0.6.5](https://github.com/rapid7/nexpose-client/wiki/Changes-to-the-Nexpose-Gem-in-Version-0.6.5)
-* [Changes to the Nexpose Gem in Version 0.6.4](https://github.com/rapid7/nexpose-client/wiki/Changes-to-the-Nexpose-Gem-in-Version-0.6.4)
-* [Changes to the Nexpose Gem in Version 0.6.3](https://github.com/rapid7/nexpose-client/wiki/Changes-to-the-Nexpose-Gem-in-Version-0.6.3)
-* [Changes to the Nexpose Gem in Version 0.6.2](https://github.com/rapid7/nexpose-client/wiki/Changes-to-the-Nexpose-Gem-in-Version-0.6.2)
-* [Changes to the Nexpose Gem in Version 0.6.1](https://github.com/rapid7/nexpose-client/wiki/Changes-to-the-Nexpose-Gem-in-Version-0.6.1)
-* [Changes to the Nexpose Gem in Version 0.6.0](https://github.com/rapid7/nexpose-client/wiki/Changes-to-the-Nexpose-Gem-in-Version-0.6.0)
-* [Changes to the Nexpose Gem in Version 0.5.6](https://github.com/rapid7/nexpose-client/wiki/Changes-to-the-Nexpose-Gem-in-Version-0.5.6)
-* [Changes to the Nexpose Gem in Version 0.5.5](https://github.com/rapid7/nexpose-client/wiki/Changes-to-the-Nexpose-Gem-in-Version-0.5.5)
-* [Changes to the Nexpose Gem in Version 0.5.4](https://github.com/rapid7/nexpose-client/wiki/Changes-to-the-Nexpose-Gem-in-Version-0.5.4)
-* [Changes to the Nexpose Gem in Version 0.5.3](https://github.com/rapid7/nexpose-client/wiki/Changes-to-the-Nexpose-Gem-in-Version-0.5.3)
-* [Changes to the Nexpose Gem in Version 0.5.2](https://github.com/rapid7/nexpose-client/wiki/Changes-to-the-Nexpose-Gem-in-Version-0.5.2)
-* [Changes to the Nexpose Gem in Version 0.5.1](https://github.com/rapid7/nexpose-client/wiki/Changes-to-the-Nexpose-Gem-in-Version-0.5.1)
 
 ## Development
 
