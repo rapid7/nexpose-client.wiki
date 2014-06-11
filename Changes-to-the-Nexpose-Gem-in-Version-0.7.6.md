@@ -1,8 +1,4 @@
-Release TBD (_11 June 2014_)
-
-## Bug Fixes
-
-TBD
+Release 11 June 2014
 
 ## New Features
 
