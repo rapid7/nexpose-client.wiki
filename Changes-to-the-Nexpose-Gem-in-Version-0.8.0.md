@@ -4,7 +4,7 @@ This release adds a dependency on [nokogiri (鋸)](https://rubygems.org/gems/nok
 
 Two methods in this version of the gem are not backwards compatible.
 * The Connection#find_vuln_check method requires that the Nexpose console be on at least version 5.9.16.
-* This version of the gem is required to download certain HTML reports via the AdhocReportConfig#generate method.
+* This version of the gem is required to download certain HTML reports via the AdhocReportConfig#generate method. This issue only affects newer report templates in the HTML format, such as "Top Remediations", "Top 10 Assets by Vulnerabilities", etc.
 
 ## Bug Fixes
 
