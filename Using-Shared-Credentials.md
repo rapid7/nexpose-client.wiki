@@ -32,7 +32,7 @@ Here we add site 42 to the list of sites this shared credential is applied to.
 Here we create a new shared credential from scratch. It's an SSH credential with SUDO privilege escalation. Note that saving of a SharedCredential does not return the assigned ID (as do most save methods in the gem); you will need to list the shared credentials to get it.
 
     cred = SharedCredential.new('SSH-SUDO nxscan')
-    cred.type = Credential::Type::SSH
+    cred.type = Credential::Service::SSH
     cred.privilege_type = Credential::ElevationType::SUDO
     cred.privilege_username = 'nxscan'
     cred.privilege_password = 'open$esam3'
