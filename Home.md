@@ -17,14 +17,6 @@ Here are walk-throughs of how to use certain features in the gem.
 * [Using Tags](https://github.com/rapid7/nexpose-client/wiki/Using-Tags)
 * [Using Multi Tenancy](https://github.com/rapid7/nexpose-client/wiki/Using-Multi-Tenancy)
 
-## Changes by Version
-
-* [Changes to the Nexpose Gem in Version 0.8.0](https://github.com/rapid7/nexpose-client/wiki/Changes-to-the-Nexpose-Gem-in-Version-0.8.0)
-* [Changes to the Nexpose Gem in Version 0.7.6](https://github.com/rapid7/nexpose-client/wiki/Changes-to-the-Nexpose-Gem-in-Version-0.7.6)
-* [Changes to the Nexpose Gem in Version 0.7.5](https://github.com/rapid7/nexpose-client/wiki/Changes-to-the-Nexpose-Gem-in-Version-0.7.5)
-* [Changes to the Nexpose Gem in Version 0.7.1](https://github.com/rapid7/nexpose-client/wiki/Changes-to-the-Nexpose-Gem-in-Version-0.7.1)
-* [Changes to the Nexpose Gem in Version 0.7.0](https://github.com/rapid7/nexpose-client/wiki/Changes-to-the-Nexpose-Gem-in-Version-0.7.0)
-
 ## Development
 
 This is information about developing the gem itself.
