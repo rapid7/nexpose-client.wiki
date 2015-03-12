@@ -1,5 +1,7 @@
 ## Install Ruby
 
+__NOTE: Ruby requirements will change with nexpose-client version 1.0.0__
+
 1. Visit http://rubyinstaller.org/downloads/
 2. Download an appropriate installer
   * The Nexpose gem requires at least Ruby 1.9.3
