@@ -1,5 +1,7 @@
 ## Install Ruby
 
+__NOTE: Ruby requirements will change with nexpose-client version 1.0.0__
+
 There are 2 typical methods to install Ruby on Ubuntu. Selecting one is up to personal preference, but some options provide more recent Ruby versions. The following assumes you are using a non-root terminal. Nexpose gem requires at least Ruby 1.9.3 and is known to work on Ruby 2.0.0 and Ruby 2.1.0.
 
 ### Install from Ubuntu repositories
