@@ -25,6 +25,7 @@ For more information on RVM installation see http://rvm.io/rvm/install
 
 1. Enter the following command: `gem install nexpose --no-ri --no-rdoc`
   * The no-ri and no-rdoc options reduce download size for the Rex dependencies
+  * If you get a permission denied error, you might need to source the RVM script with "source ~/.rvm/scripts/rvm"
 2. Check the Nexpose gem version installed: `gem list | grep nexpose`
 
 ## Log in to Nexpose using `irb`
