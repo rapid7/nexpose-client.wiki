@@ -28,3 +28,5 @@ This is information about developing the gem itself.
 Guides for converting across versions of the gem.
 
 * [0.2.x to 0.5](https://github.com/rapid7/nexpose-client/wiki/Conversion-Guide:-0.2.x-to-0.5.0)
+
+* [0.9.x to 1.0](https://github.com/rapid7/nexpose-client/wiki/Conversion-Guide:-0.9.x-to-1.0.0)
