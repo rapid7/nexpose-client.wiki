@@ -29,14 +29,23 @@ The method _save_dynamic_criteria()_ was removed. Users can save search criteria
 
 The method _load_dynamic_attributes()_ was removed. Users can load search criteria using the _load()_ method.
 
-The method _\_append_shared_creds_to_xml()_ was removed. Users can set shared scan credentials using the _shared_credentials_ field.
+The method _\_append_shared_creds_to_xml(connection, xml)_ was removed. Users can set shared scan credentials using the _shared_credentials_ field.
 
 ## Schedule
 The field _template_ was renamed to _scan_template_id_.
 
 Added the scan template as an optional parameter to the constructor.
 
-## Credential
+## SiteCredential
+The parameter list for method _self.for_service()_ was altered to include the required field _name_. The parameter list was also reordered from:
+
+    SiteCredential::for_service(service, user, password, realm, host, port)
+
+to:
+
+    SiteCredential::for_service(name, id, desc, host, port, service)
+
+The field _blob_ was removed.
 
 ## Alert
 Removed the Alert class. The _Alert_ class is no longer needed to create syslog, snmp, or smtp alerts.
