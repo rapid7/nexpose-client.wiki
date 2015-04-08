@@ -25,11 +25,11 @@ The field _discovery_connection_id_ was renamed to _discovery_config_.
 
 The field _is_dynamic_ was removed. Users no longer needs to explicitly declare a site to be dynamic. Users can still determine whether site is dynamic by using the _is_dynamic?_ method.
 
-The method _save_dynamic_criteria()_ was removed. Users can save search criteria using the __save()__ method.
+The method _save_dynamic_criteria()_ was removed. Users can save search criteria using the _save()_ method.
 
 The method _load_dynamic_attributes()_ was removed. Users can load search criteria using the _load()_ method.
 
-The method __append_shared_creds_to_xml()_ was removed. Users can set shared scan credentials using the _shared_credentials_ field.
+The method _\_append_shared_creds_to_xml()_ was removed. Users can set shared scan credentials using the _shared_credentials_ field.
 
 ## Schedule
 The field _template_ was renamed to _scan_template_id_.
