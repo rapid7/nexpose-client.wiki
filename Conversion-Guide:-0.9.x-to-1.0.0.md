@@ -8,27 +8,27 @@ TODO: Fill this in
 ## Credential
 
 ## Alert
-Removed the Alert class. The __Alert__ class is no longer needed to create syslog, snmp, or smtp alerts.
+Removed the Alert class. The _Alert_ class is no longer needed to create syslog, snmp, or smtp alerts.
 
 ## SyslogAlert
-Moving fields from __Alert__ class to classes __SyslogAlert__.
+Moving fields from _Alert_ class to classes _SyslogAlert_.
 
 Constructor parameters were altered to include all required fields. Optional fields were given default values.
 
-The methods __parse()__ and __to_xml__ were removed.
+The methods _parse()_ and _to_xml_ were removed.
 
 ## SNMPAlert
-Moving fields from __Alert__ class to classes __SNMPAlert__.
+Moving fields from _Alert_ class to classes _SNMPAlert_.
 
 Constructor parameters were altered to include all required fields. Optional fields were given default values.
 
-The methods __parse()__ and __to_xml__ were removed.
+The methods _parse()_ and _to_xml_ were removed.
 
 ## SMTPAlert
-Moving fields from __Alert__ class to classes __SMTPAlert__.
+Moving fields from _Alert_ class to classes _SMTPAlert_.
 
 Constructor parameters were altered to include all required fields. Optional fields were given default values.
 
-The methods __parse()__ and __to_xml__ were removed.
+The methods _parse()_ and _to_xml_ were removed.
 
-The field __limit_text__ was renamed to __verbose__.
+The field _limit_text_ was renamed to _verbose_.
