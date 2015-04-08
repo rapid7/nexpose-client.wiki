@@ -1,9 +1,32 @@
 This is a break-down of the breaking API changes between versions 0.9.x and 1.0. It should aid in converting existing scripts which you may have written. I've tried to organize these by which ones are most likely to affect existing code. This document does not extensively cover wholly new features introduced in the 1.0 version of the gem.
 
 TODO: Fill this in
+## Removal of parse(xml) and to_xml methods
+The _parse(xml)_ and _to_xml_ methods were removed from the following classes:
+* Site
+* SyslogAlert
+* SNMPAlert
+* SMTPAlert
+
 ## Site
+The field _scan_template_ was renamed to _scan_template_id_.
+
+The field _engine_ was renamed to _engine_id_.
+
+The field _assets_ was renamed to _included_addresses_.
+
+The field _exclude_ was renamed to _excluded_addresses_.
+
+The field _credentials_ was renamed to _site_credentials_.
+
+The field _is_dynamic_ was removed. Users no longer needs to explicitly declare a site to be dynamic. Users can still determine whether site is dynamic by using the _is_dynamic?_ method.
+
+save_dynamic_criteria
 
 ## Schedule
+The field _template_ was renamed to _scan_template_id_.
+
+Added the scan template as an optional parameter to the constructor.
 
 ## Credential
 
@@ -15,20 +38,14 @@ Moving fields from _Alert_ class to classes _SyslogAlert_.
 
 Constructor parameters were altered to include all required fields. Optional fields were given default values.
 
-The methods _parse()_ and _to_xml_ were removed.
-
 ## SNMPAlert
 Moving fields from _Alert_ class to classes _SNMPAlert_.
 
 Constructor parameters were altered to include all required fields. Optional fields were given default values.
 
-The methods _parse()_ and _to_xml_ were removed.
-
 ## SMTPAlert
 Moving fields from _Alert_ class to classes _SMTPAlert_.
 
 Constructor parameters were altered to include all required fields. Optional fields were given default values.
-
-The methods _parse()_ and _to_xml_ were removed.
 
 The field _limit_text_ was renamed to _verbose_.
