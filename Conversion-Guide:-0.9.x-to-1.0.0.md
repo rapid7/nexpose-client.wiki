@@ -8,6 +8,14 @@ The _parse(xml)_ and _to_xml_ methods were removed from the following classes:
 * SNMPAlert
 * SMTPAlert
 
+## Moved classes to Nexpose::WebCredentials module.
+We moved the following classes to the _Nexpose::WebCredentials_ module:
+* Header
+* Headers
+* Field
+* HTMLForm
+* HTMLForms
+
 ## Site
 The field _scan_template_ was renamed to _scan_template_id_.
 
@@ -46,14 +54,6 @@ to:
     SiteCredential::for_service(name, id, desc, host, port, service)
 
 The field _blob_ was removed.
-
-## Moved classes to Nexpose::WebCredentials module.
-We moved the following classes to the _Nexpose::WebCredentials_ module:
-* Header
-* Headers
-* Field
-* HTMLForm
-* HTMLForms
 
 ## Alert
 Removed the Alert class. The _Alert_ class is no longer needed to create syslog, snmp, or smtp alerts.
