@@ -47,6 +47,14 @@ to:
 
 The field _blob_ was removed.
 
+## Moved classes to Nexpose::WebCredentials module.
+We moved the following classes to the _Nexpose::WebCredentials_ module:
+* Header
+* Headers
+* Field
+* HTMLForm
+* HTMLForms
+
 ## Alert
 Removed the Alert class. The _Alert_ class is no longer needed to create syslog, snmp, or smtp alerts.
 
