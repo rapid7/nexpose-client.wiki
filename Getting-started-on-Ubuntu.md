@@ -1,14 +1,6 @@
 ## Install Ruby
 
-__NOTE: Ruby requirements will change with nexpose-client version 1.0.0__
-
-There are 2 typical methods to install Ruby on Ubuntu. Selecting one is up to personal preference, but some options provide more recent Ruby versions. The following assumes you are using a non-root terminal. Nexpose gem requires at least Ruby 1.9.3 and is known to work on Ruby 2.0.0 and Ruby 2.1.0.
-
-### Install from Ubuntu repositories
-
-1. Run `sudo apt-get update` to get the latest package listing
-2. Run `sudo apt-get install ruby1.9.1-full` to install Ruby 1.9.3
-3. Check the Ruby version with `ruby --version`
+The following assumes you are using a non-root terminal. Nexpose gem requires at least Ruby 2.1 and is known to work on Ruby 2.1.5 and Ruby 2.2.1.
 
 ### Install with RVM
 
@@ -17,7 +9,7 @@ The simplest way to install Ruby with RVM is to run the following command, as a 
 1. `\curl -sSL https://get.rvm.io | bash -s stable --ruby`
 2. Check the Ruby version with `ruby --version`
 
-As of this writing, the above command will install the latest release of Ruby 2.1.0
+The above command will install the latest release of Ruby.
 
 For more information on RVM installation see http://rvm.io/rvm/install
 
@@ -25,10 +17,13 @@ For more information on RVM installation see http://rvm.io/rvm/install
 
 1. Enter the following command: `gem install nexpose --no-ri --no-rdoc`
   * The no-ri and no-rdoc options reduce download size for the Rex dependencies
-  * If you get a permission denied error, you might need to source the RVM script with "source ~/.rvm/scripts/rvm"
-2. Check the Nexpose gem version installed: `gem list | grep nexpose`
+  * If you get a permission denied error, you might need to source the RVM script with `source ~/.rvm/scripts/rvm`
+  * If you need a specific version of the gem, use `gem install nexpose:1.0.0` replacing `1.0.0` with the desired version
+2. Check the Nexpose gem version(s) installed: `gem list | grep nexpose`
 
 ## Log in to Nexpose using `irb`
+
+This section is optional, but recommended for new users of the gem to make sure it's working correctly.
 
 1. In your terminal run `irb` to launch the Ruby interpreter
 2. Enter the following lines to load the Nexpose gem and setup a connection to a Nexpose Security Console
