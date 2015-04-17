@@ -43,7 +43,7 @@ The field _template_ was renamed to _scan_template_id_.
 
 Added the scan template as an optional parameter to the constructor.
 
-The method start now returns a Time rather than a String.
+The method _start_ now returns a Time rather than a String.
 
 ## SiteCredential
 The parameter list for method _self.for_service()_ was altered to include the required field _name_. The parameter list was also reordered from:
