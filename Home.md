@@ -16,6 +16,7 @@ Here are walk-throughs of how to use certain features in the gem.
 * [Creating a Scan Template of Recent Vulnerability Checks](https://github.com/rapid7/nexpose-client/wiki/Creating-a-Scan-Template-of-Recent-Vulnerability-Checks)
 * [Using Tags](https://github.com/rapid7/nexpose-client/wiki/Using-Tags)
 * [Using Multi Tenancy](https://github.com/rapid7/nexpose-client/wiki/Using-Multi-Tenancy)
+* [Using Discovery Connections](https://github.com/rapid7/nexpose-client/wiki/Using-Discovery-Connections)
 
 ## Development
 
