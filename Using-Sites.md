@@ -15,7 +15,7 @@ This will load in the configuration of an existing site. It can be used to modif
 
     site = Site.load(nsc, 42)
     site.engine = 5
-    site.scan_template = 'full-audit'
+    site.scan_template_name = 'full-audit'
     site.save(nsc)
 
 ## Copy an Existing Site
