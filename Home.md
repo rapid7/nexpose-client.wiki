@@ -17,6 +17,7 @@ Here are walk-throughs of how to use certain features in the gem.
 * [Using Tags](https://github.com/rapid7/nexpose-client/wiki/Using-Tags)
 * [Using Multi Tenancy](https://github.com/rapid7/nexpose-client/wiki/Using-Multi-Tenancy)
 * [Using Discovery Connections](https://github.com/rapid7/nexpose-client/wiki/Using-Discovery-Connections)
+* [Using Two Factor Authentication](https://github.com/rapid7/nexpose-client/wiki/Using-Two-Factor-Authentication)
 
 ## Development
 
