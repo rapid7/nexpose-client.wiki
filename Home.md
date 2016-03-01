@@ -15,7 +15,7 @@ Here are walk-throughs of how to use certain features in the gem.
 * [Using Shared Credentials](https://github.com/rapid7/nexpose-client/wiki/Using-Shared-Credentials)
 * [Creating a Scan Template of Recent Vulnerability Checks](https://github.com/rapid7/nexpose-client/wiki/Creating-a-Scan-Template-of-Recent-Vulnerability-Checks)
 * [Using Tags](https://github.com/rapid7/nexpose-client/wiki/Using-Tags)
-* [Using Multi Tenancy](https://github.com/rapid7/nexpose-client/wiki/Using-Multi-Tenancy)
+* [Using Multi Tenancy](https://github.com/rapid7/nexpose-client/wiki/Using-Multi-Tenancy) (Outdated)
 * [Using Discovery Connections](https://github.com/rapid7/nexpose-client/wiki/Using-Discovery-Connections)
 * [Using Two Factor Authentication](https://github.com/rapid7/nexpose-client/wiki/Using-Two-Factor-Authentication)
 
@@ -29,5 +29,5 @@ This is information about developing the gem itself.
 
 Guides for converting across versions of the gem.
 
-* [0.2.x to 0.5](https://github.com/rapid7/nexpose-client/wiki/Conversion-Guide:-0.2.x-to-0.5.0)
+* [0.2.x to 0.5](https://github.com/rapid7/nexpose-client/wiki/Conversion-Guide:-0.2.x-to-0.5.0) (Deprecated)
 * [0.9.x to 1.0](https://github.com/rapid7/nexpose-client/wiki/Conversion-Guide:-0.9.x-to-1.0.0)
