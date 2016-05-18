@@ -1,0 +1,58 @@
+### Introduction
+
+The Nexpose::Wait class is meant to be an easy way to add a few lines to your scripts in order to make sure certain actions have completed prior to moving on to the next steps within your task. It has built in methods for common actions, and a custom option for more specific needs.
+
+
+### Initialize
+
+The Nexpose::Wait uses the keyword arguments feature in the Ruby language for calling a method, so it might look a bit odd at first, but using keyword arguments should be more convenient overall. 
+```code:ruby```
+wait = Nexpose::Wait.new(retry_count: 5, timeout: 60, polling_interval: 5)
+```
+At this point you've instantiated a new Wait object which will try to evaluate every five seconds, for a total of 300 seconds (60 second timeout, retrying five total times - 60 seconds multiplied by 5). 
+
+
+### Applying
+
+There are now three methods which are available: 
+```code:ruby```
+wait.for_report
+
+wait.for_integration
+
+wait.for_judgment
+```
+
+### for_report
+
+`wait.for_report` will allow you to wait for a report to finish, and allow you to act once the timeout has been reached. Similar to how you initialized the object, all the methods also use Ruby's keyword arguments.
+```code:ruby```
+wait.for_report(nexpose_connection: nsc, report_id: 1)
+```
+This will use the `wait` we initialized above, and we pass in our nsc connection object, and the ID of the report we want to wait on. This will wait for the report status to 'Generated'.
+
+### for_integration
+
+`wait.for_integration` will allow you to wait for a scan to be at a certain state before moving on. 
+```code:ruby```
+wait.for_integration(nexpose_connection: nsc, scan_id: 1, status: 'finished')
+```
+Common statuses would be `finished`, `stopped`,  `running`, `integrating` or `paused`. Whichever status our heart desires we can just have the `wait.for_integration` keep asking Nexpose the status of that particular scan.
+
+
+### for_judgment
+
+`wait.for_judgment` is a bit of a wildcard, because instead of the method looking for something Nexpose specific, we can have this wait do whatever we need. One example might be, we have kicked off a few small scans and we want to wait for them all to finish. 
+```code:ruby```
+wait.for_judgment( proc: -> { nsc.activity.empty?}, desc: "Waiting for All Scan Activity to be Complete")
+```
+For this method, we create a [proc](http://ruby-doc.org/core-2.2.0/Proc.html) that uses the `nsc.activity` method to tell us if any scans are running. The proc can literally be any condition that we want to wait until is true. 
+```code:ruby```
+wait.for_judgment( proc: -> {1 == 1}, desc: "Waiting for one to equal one...")
+```
+ Above is a silly example, but it's to show that we do not need to use a Nexpose function inside of our `wait.for_judgment` method. Another example might be you have another tool running along side your script, and you would like to wait for an action within that tool to finish prior to doing something within Nexpose. 
+```code:ruby```
+wait.for_judgment( proc: -> {Tool::Status == 'Ready'}, desc: "Waiting for external tool to finish.")
+```
+ We use the `desc:` argument to tell us what this judgment is judging. This will be more clear when we look at getting the error message when our wait fails.
+
