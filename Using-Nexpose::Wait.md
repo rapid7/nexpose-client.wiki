@@ -68,3 +68,31 @@ wait.for_report(nexpose_connection: nsc, report_id: 1)
 raise wait.error_message unless wait.ready?
 ```
 
+
+### Reuse
+The Nexpose::Wait class has the ability for the same instance of the object to be reused. This might be helpful if you want to define one global set of default timeouts and polling intervals, without having to instantiate a new wait object. For example, if you have a script that will generate a bunch of reports, and you want to wait for all of them, you do not necessarily need to re-instantiate your `wait`. 
+
+```code:ruby```
+wait = Nexpose::Wait.new(retry_count: 5, timeout: 60, polling_interval: 5)
+wait.for_report(nexpose_connection: nsc, report_id: 1)
+raise wait.error_message unless wait.ready?
+
+wait.for_report(nexpose_connection: nsc, report_id: 2)
+raise wait.error_message unless wait.ready?
+
+wait.for_report(nexpose_connection: nsc, report_id: 3)
+raise wait.error_message unless wait.ready?
+```
+In the above example we just called `Nexpose::Wait.new` only once, but we were able to reuse the same object for each of our different `report_id`s. We can also reuse the same object and use any of the different `.for_` methods with the same result.
+
+```code:ruby```
+wait = Nexpose::Wait.new(retry_count: 5, timeout: 60, polling_interval: 5)
+wait.for_report(nexpose_connection: nsc, report_id: 1)
+raise wait.error_message unless wait.ready?
+
+wait.for_integration(nexpose_connection: nsc, scan_id: 1, status: 'finished')
+raise wait.error_message unless wait.ready?
+
+wait.for_judgment( proc: -> { nsc.activity.empty?}, desc: "Waiting for All Scan Activity to be Complete")
+raise wait.error_message unless wait.ready?
+```
