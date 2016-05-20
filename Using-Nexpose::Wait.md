@@ -11,7 +11,11 @@ wait = Nexpose::Wait.new(retry_count: 5, timeout: 60, polling_interval: 5)
 ```
 At this point you've instantiated a new Wait object which will try to evaluate every five seconds, for a total of 300 seconds (60 second timeout, retrying five total times - 60 seconds multiplied by 5). 
 
-Since we are using keyword arguments, you can initialize `retry_count`, `timeout` and `polling_interval` in any order. And if you want to use just the default values, you do not need to include any extra arguments. 
+Since we are using keyword arguments, you can initialize `retry_count`, `timeout` and `polling_interval` in any order. And if you want to use just the default values, you do not need to include any arguments. 
+The following code uses just the default values.
+```code:ruby```
+wait = Nexpose::Wait.new
+```
 
 Default Values:
 * `retry_count` 0
