@@ -56,3 +56,15 @@ wait.for_judgment( proc: -> {Tool::Status == 'Ready'}, desc: "Waiting for extern
 ```
  We use the `desc:` argument to tell us what this judgment is judging. This will be more clear when we look at getting the error message when our wait fails.
 
+
+### Error Handling 
+
+Now that we've setup our `wait` how do we know that it actually worked?
+We can know if the `wait` finished without error, by using `wait.ready?`. Also the error message is available with the type of error that was encountered, `wait.error_message`. Note: `wait.error_message`always has a value, and you should only rely on `wait.ready?` to know if your `wait` successfully completed. A common full example is shown below.
+
+```code:ruby```
+wait = Nexpose::Wait.new(retry_count: 5, timeout: 60, polling_interval: 5)
+wait.for_report(nexpose_connection: nsc, report_id: 1)
+raise wait.error_message unless wait.ready?
+```
+
