@@ -1,9 +1,9 @@
 ### Introduction
 
-The Nexpose::Wait class is meant to be an easy way to add a few lines to your scripts in order to make sure certain actions have completed prior to moving on to the next steps within your task. It has built in methods for common actions, and a custom option for more specific needs.
+The [Nexpose::Wait](https://github.com/rapid7/nexpose-client/blob/master/lib/nexpose/wait.rb) class is meant to be an easy way to add a few lines to your scripts in order to make sure certain actions have completed prior to moving on to the next steps within your task. It has built in methods for common actions, and a custom option for more specific needs.
 
 
-### Initialize
+### [Initialize](https://github.com/rapid7/nexpose-client/blob/master/lib/nexpose/wait.rb#L5)
 
 The Nexpose::Wait uses the keyword arguments feature in the Ruby language for calling a method, so it might look a bit odd at first, but using keyword arguments should be more convenient overall. 
 ```code:ruby```
@@ -23,7 +23,7 @@ wait.for_integration
 wait.for_judgment
 ```
 
-### for_report
+### [for_report](https://github.com/rapid7/nexpose-client/blob/master/lib/nexpose/wait.rb#L17)
 
 `wait.for_report` will allow you to wait for a report to finish, and allow you to act once the timeout has been reached. Similar to how you initialized the object, all the methods also use Ruby's keyword arguments.
 ```code:ruby```
@@ -31,7 +31,7 @@ wait.for_report(nexpose_connection: nsc, report_id: 1)
 ```
 This will use the `wait` we initialized above, and we pass in our nsc connection object, and the ID of the report we want to wait on. This will wait for the report status to 'Generated'.
 
-### for_integration
+### [for_integration](https://github.com/rapid7/nexpose-client/blob/master/lib/nexpose/wait.rb#L33)
 
 `wait.for_integration` will allow you to wait for a scan to be at a certain state before moving on. 
 ```code:ruby```
@@ -40,7 +40,7 @@ wait.for_integration(nexpose_connection: nsc, scan_id: 1, status: 'finished')
 Common statuses would be `finished`, `stopped`,  `running`, `integrating` or `paused`. Whichever status our heart desires we can just have the `wait.for_integration` keep asking Nexpose the status of that particular scan.
 
 
-### for_judgment
+### [for_judgment](https://github.com/rapid7/nexpose-client/blob/master/lib/nexpose/wait.rb#L46)
 
 `wait.for_judgment` is a bit of a wildcard, because instead of the method looking for something Nexpose specific, we can have this wait do whatever we need. One example might be, we have kicked off a few small scans and we want to wait for them all to finish. 
 ```code:ruby```
