@@ -40,7 +40,7 @@ silo = Silo.new do |silo|
   silo.max_users = 5
   silo.description = 'Silo for testing network configurations'
 end
-silo.save(nsc)
+silo.create(nsc)
 ```
 
 ### Multi Tenant User
