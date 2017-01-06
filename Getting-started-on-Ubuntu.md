@@ -1,6 +1,6 @@
 ## Install Ruby
 
-The following assumes you are using a non-root terminal. Nexpose gem requires at least Ruby 2.1 and is known to work on Ruby 2.1.5 and Ruby 2.2.1.
+The following assumes you are using a non-root terminal. Nexpose gem requires at least Ruby 2.1.x and is known to work on Ruby 2.2x and Ruby 2.3.x.
 
 ### Install with RVM
 
