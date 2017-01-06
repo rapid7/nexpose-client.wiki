@@ -2,7 +2,7 @@
 
 1. Visit http://rubyinstaller.org/downloads/
 2. Download an appropriate installer
-  * The Nexpose gem requires at least Ruby 2.1
+  * The Nexpose gem requires at least Ruby 2.1.x
   * The Nexpose gem is known to work on Ruby 2.2.x and 2.3.x
   * 64-bit Ruby is recommended (required for scripts that use large data sets)
 3. Install Ruby with the downloaded installer
