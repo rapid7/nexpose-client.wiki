@@ -50,11 +50,13 @@ If you have saved the certificate to a file, you can load it first:
 
 ```ruby
 # Read the file named cert.pem from the current working directory
-trust_cert = File.read('cert.pem')
+trust_cert = ::File.read('cert.pem')
 ```
 
 Whether you read from file or already have the certificate in a variable, pass it to the `Nexpose::Connection` constructor:
 ```ruby
+require 'nexpose'
+
 # use the loaded cert string to create a "trusted" connection
 puts "Connecting to Nexpose instance at #{host}:#{port} with username #{user}..."
 nsc = Nexpose::Connection.new(host, user, pass, port, nil, nil, trust_cert)
