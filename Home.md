@@ -4,6 +4,8 @@ Welcome to the nexpose-client wiki!
 
 Get started with the Nexpose gem and Ruby on [Windows](https://github.com/rapid7/nexpose-client/wiki/Getting-started-on-Windows) or [Ubuntu](https://github.com/rapid7/nexpose-client/wiki/Getting-started-on-Ubuntu).
 
+If you're looking for ready-made scripts or would like to share your own please visit the [Nexpose Resources](https://github.com/rapid7/nexpose-resources) project.
+
 ## Release Notes
 * [View the Release Notes Page](https://github.com/rapid7/nexpose-client/releases) to see what has changed in the latest Release.
 
