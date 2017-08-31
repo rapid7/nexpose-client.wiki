@@ -35,7 +35,7 @@ nsc
  @username="username">
 ```
 
-These timeouts will now be used for **all** http(s) requests going forward. 
+##### :exclamation: These timeouts will now be used for **all** http(s) requests going forward. :exclamation: 
 
 ### Error Output:
 Both of Ruby's HTTP timeouts, `:read_timeout` and `:open_timeout` throw different errors, and the log output  of nexpose-client will look similar for both. But we will include in the log message, which Timeout error was raised. 
