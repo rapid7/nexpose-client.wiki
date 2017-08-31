@@ -8,7 +8,7 @@ Generally speaking, you should not need to edit either of the default 2min timeo
 
 The `Nexpose::Connection.timeout` attribute is mapped to Ruby's http `:read_timeout` value, while `Nexpose::Connection.open_timeout` uses the same name of Ruby's http `:open_timeout` attribute. 
 
-#### :exclamation: Before adjusting either timeout value, be sure to understand how they are used by Ruby. :exclamation:
+##### :exclamation: Before adjusting either timeout value, be sure to understand how they are used by Ruby. :exclamation:
 
 ___
 
