@@ -44,16 +44,16 @@ nsc.timeout = 10
 => 10
 nsc.list_assets
 => Nexpose::APIError: NexposeAPI: Action failed: 
-Nexpose did not respond within 10 seconds Net::ReadTimeout. 
-Reference the Wiki for information on setting the different Timeout values.
+   Nexpose did not respond within 10 seconds Net::ReadTimeout. 
+   Reference the Wiki for information on setting the different Timeout values.
 ```
 ```ruby
 nsc.open_timeout = 20
 => 20
 nsc.list_assets
 => Nexpose::APIError: NexposeAPI: Action failed:
-Nexpose did not respond within 20 seconds Net::OpenTimeout. 
-Reference the Wiki for information on setting the different Timeout values.
+   Nexpose did not respond within 20 seconds Net::OpenTimeout. 
+   Reference the Wiki for information on setting the different Timeout values.
 ```
 This will allow to help troubleshoot which timeout to adjust. 
 
