@@ -41,6 +41,7 @@ ___
 
 ### Error Output:
 Both of Ruby's HTTP timeouts, `:read_timeout` and `:open_timeout` throw different errors, and the log output  of nexpose-client will look similar for both. But we will include in the log message, which Timeout error was raised. 
+
 ```ruby
 nsc.timeout = 10
 => 10
@@ -49,6 +50,7 @@ nsc.list_assets
    Nexpose did not respond within 10 seconds Net::ReadTimeout. 
    Reference the Wiki for information on setting the different Timeout values.
 ```
+
 ```ruby
 nsc.open_timeout = 20
 => 20
