@@ -2,7 +2,7 @@
 
 Generally speaking, you should not need to edit either of the default 2min timeouts while using this gem. However, there comes a time when one must perform a large task, or complete a bulk operation which could possibly take longer than the 2min defaults. 
 
-### There are two different http timeouts available to the [Nexpose::Connection](https://github.com/rapid7/nexpose-client/blob/master/lib/nexpose/connection.rb#L60-L67) object.
+##### There are two different http timeouts available to the [Nexpose::Connection](https://github.com/rapid7/nexpose-client/blob/master/lib/nexpose/connection.rb#L60-L67) object.
 - `:timeout` [:arrow_upper_right:](https://ruby-doc.org/stdlib/libdoc/net/http/rdoc/Net/HTTP.html#read_timeout-attribute-method)
 - `:open_timeout` [:arrow_upper_right:](http://ruby-doc.org/stdlib/libdoc/net/http/rdoc/Net/HTTP.html#open_timeout-attribute-method)
 
@@ -12,7 +12,7 @@ The `Nexpose::Connection.timeout` attribute is mapped to Ruby's http `:read_time
 
 ___
 
-### Usage:
+#### Usage:
 ```ruby
 nsc = Nexpose::Connection.new(hostname, username, password)
 ```
