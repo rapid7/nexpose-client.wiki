@@ -6,6 +6,7 @@ Get started with the Nexpose gem and Ruby on [Windows](https://github.com/rapid7
 
 ## Release Notes
 * [View the Release Notes Page](https://github.com/rapid7/nexpose-client/releases) to see what has changed in the latest Release.
+* [View the Change Log](https://github.com/rapid7/nexpose-client/blob/master/CHANGELOG.md) for a more detailed list of what has changed for each version.
 
 ## Walk-throughs
 
@@ -22,6 +23,7 @@ Here are walk-throughs of how to use certain features in the gem.
 * [Using Discovery Connections](https://github.com/rapid7/nexpose-client/wiki/Using-Discovery-Connections)
 * [Using Two Factor Authentication](https://github.com/rapid7/nexpose-client/wiki/Using-Two-Factor-Authentication)
 * [Trusting the Nexpose web server certificate for TLS connections](https://github.com/rapid7/nexpose-client/wiki/Trusting-the-Nexpose-web-server-certificate-for-TLS-connections)
+* [Using/Setting Nexpose-client HTTP Timeouts](https://github.com/rapid7/nexpose-client/wiki/Using-nexpose-client-http-timeouts)
 
 ## Development
 
