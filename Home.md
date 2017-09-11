@@ -25,7 +25,7 @@ Here are walk-throughs of how to use certain features in the gem.
 * [Using Discovery Connections](https://github.com/rapid7/nexpose-client/wiki/Using-Discovery-Connections)
 * [Using Two Factor Authentication](https://github.com/rapid7/nexpose-client/wiki/Using-Two-Factor-Authentication)
 * [Trusting the Nexpose web server certificate for TLS connections](https://github.com/rapid7/nexpose-client/wiki/Trusting-the-Nexpose-web-server-certificate-for-TLS-connections)
-* [Using/Setting Nexpose-client HTTP Timeouts](https://github.com/rapid7/nexpose-client/wiki/Using-nexpose-client-http-timeouts)
+* [Using/Setting Nexpose-client HTTP Timeouts](https://github.com/rapid7/nexpose-client/wiki/Using-Connection-HTTP-timeouts)
 
 ## Development
 
