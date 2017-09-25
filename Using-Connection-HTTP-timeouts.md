@@ -1,9 +1,9 @@
 ## How to use Nexpose-client HTTP Timeouts
 
 ##### This is a new Feature found in v7.0.0
-Generally speaking, you should not need to edit either of the default 2min timeouts while using this gem. However, there comes a time when one must perform a large task, or complete a bulk operation which could possibly take longer than the 2min defaults. 
+Generally speaking, you should not need to edit either of the default 120second timeouts while using this gem. However, there comes a time when one must perform a large task, or complete a bulk operation which could possibly take longer than the 120second defaults. 
 
-##### There are two different http timeouts available to the [Nexpose::Connection](https://github.com/rapid7/nexpose-client/blob/master/lib/nexpose/connection.rb#L60-L67) object.
+##### There are two different http timeouts available to the [Nexpose::Connection](https://github.com/rapid7/nexpose-client/blob/master/lib/nexpose/connection.rb#L60-L67) object, and the values are the number of seconds to wait. 
 - [`:timeout` :arrow_upper_right:](https://ruby-doc.org/stdlib/libdoc/net/http/rdoc/Net/HTTP.html#read_timeout-attribute-method)
 - [`:open_timeout` :arrow_upper_right:](http://ruby-doc.org/stdlib/libdoc/net/http/rdoc/Net/HTTP.html#open_timeout-attribute-method)
 
@@ -19,7 +19,7 @@ nsc = Nexpose::Connection.new(hostname, username, password)
 ```
 
 You can edit the timeouts anytime after the creation of the `Connection` object. 
-
+Just set the number of seconds to wait until we timeout.
 ```ruby
 nsc.timeout = 10
 => 10
